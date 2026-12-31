@@ -209,7 +209,15 @@ If the module is in use, close applications using it before unloading it.
 
 ```
 sudo /sbin/vboxconfig
+
 ```
+sudo /sbin/vboxconfig
+
+1995 sudo /sbin/vboxconfig; sudo modprobe vboxdrv; mokutil --sb-state
+
+1996 sudo mokutil --import /var/lib/shim-signed/mok/MOK.der
+
+1997 sudo reboot
 
 **Step 2: Check Secure Boot**
 
