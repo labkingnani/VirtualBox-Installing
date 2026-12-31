@@ -144,7 +144,7 @@ Click New and enter:
 
 **Step 3: Configure Motherboard settings**
 
-- Base Memory: 1024 MB
+- Base Memory: 1024 MB or 512MB
 - Enable EFI: Unchecked
 
 **Step 4: Configure Processor settings**
@@ -232,3 +232,6 @@ After completing this practical, students will be able to:
 - Identify and troubleshoot common installation errors.
 
 **Result:** Oracle VM VirtualBox 7.2 and ReactOS are installed and configured on Ubuntu.
+
+made by
+Goutham and loverboyuday
